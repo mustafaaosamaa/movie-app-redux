@@ -1,0 +1,368 @@
+/* body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+form {
+  margin: 20px 0;
+}
+
+form input {
+  margin: 10px;
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #007bff;
+}
+
+form button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.movies-list {
+  margin-top: 30px;
+}
+
+.movie-card {
+  background-color: white;
+  padding: 15px;
+  margin: 10px auto;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.movie-card p {
+  margin: 5px 0;
+}
+  
+*/
+
+/* day5 */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0f172a; /* dark navy background */
+  color: #e2e8f0;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+  background: #111827;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+nav h2 {
+  color: #38bdf8;
+  font-size: 22px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+strike {
+  color: red;
+}
+/* ================= PAGE WRAPPER ================= */
+
+.container {
+  padding: 30px;
+}
+
+/* ================= HOME GRID ================= */
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ================= MOVIE CARD ================= */
+
+.movie-card {
+  background: #1e293b;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.movie-card h1 {
+  color: #cbd5e1;
+}
+
+.movie-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Buttons */
+.movie-card button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+.movie-card button:nth-child(4) {
+  background: #22c55e;
+  color: white;
+}
+
+.movie-card button:nth-child(5) {
+  background: coral;
+  color: white;
+}
+
+.movie-card button:nth-child(6) {
+  background: #f59e0b;
+  color: black;
+}
+
+.movie-card button:nth-child(7) {
+  background: #ef4444;
+  color: white;
+}
+
+.movie-card button:hover {
+  opacity: 0.8;
+}
+
+/* ================= FORM ================= */
+
+form {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  width: 400px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #0f172a;
+  color: white;
+}
+
+form button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0ea5e9;
+}
+
+/* ================= MOVIE DETAILS PAGE ================= */
+
+.details-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.details-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.details-card h1 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.details-card p {
+  margin: 8px 0;
+  color: #cbd5e1;
+}
+
+.details-card strong {
+  color: white;
+}
+
+/* ================= NAVBAR (UPDATED MODERN STYLE) ================= */
+
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #111827);
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+  color: #38bdf8;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* links container */
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+/* links styling */
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+  padding: 6px 0;
+}
+
+/* hover effect */
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+
+/* active feel (optional later with NavLink) */
+
+/* Movie image */
+.movie-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Make card cleaner */
+.movie-card {
+  overflow: hidden;
+}
+
+/* layout inside details */
+.details-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* image section */
+.details-image img {
+  width: 260px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* info section */
+.details-info {
+  flex: 1;
+}
+
+.details-info h1 {
+  margin-bottom: 10px;
+}
+
+.details-info p {
+  margin: 6px 0;
+}
+
+/* description box */
+.details-description {
+  margin-top: 15px;
+  padding: 12px;
+  background: #0f172a;
+  border-radius: 10px;
+}
